@@ -4,5 +4,5 @@ test_cases:
     300_ODO: 125542.4
   response: 7E80562043B3BDD
 - expected_values:
-    300_ODO: 125763.584
-  response: 7E80562043B3BF8
+    300_ODO: 125771.776
+  response: 7E80562043B3BF9
