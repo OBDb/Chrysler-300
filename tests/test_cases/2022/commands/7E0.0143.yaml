@@ -10,19 +10,19 @@ test_cases:
     LOAD_ABS: 20.78431
   response: '0000441430035'
 - expected_values:
+    LOAD_ABS: 21.17647
+  response: "0143\n000 04 41 43 00 36 "
+- expected_values:
     LOAD_ABS: 25.4902
   response: |-
     0143
     0000441430041
 - expected_values:
-    LOAD_ABS: 14.90196
-  response: "0143\n480 04 41 43 00 26 "
-- expected_values:
     LOAD_ABS: 8.62745
   response: "0143\n7E8 04 41 43 00 16 "
 - expected_values:
-    LOAD_ABS: 57.64706
-  response: "0143\n7E8 04 41 43 00 93 "
+    LOAD_ABS: 77.64706
+  response: "0143\n7E8 04 41 43 00 C6 "
 - expected_values:
     LOAD_ABS: 9.01961
   response: '7E8 04 41 43 00 17 '
