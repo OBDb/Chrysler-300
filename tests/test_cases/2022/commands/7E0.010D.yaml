@@ -18,6 +18,11 @@ test_cases:
     00003410D00
     7E903410D00
 - expected_values:
+    VSS: 47
+  response: |-
+    00003410D30
+    7E903410D2F
+- expected_values:
     VSS: 0
   response: "010D\n000 03 41 0D 00 \n7E9 03 41 0D 00 "
 - expected_values:
@@ -29,6 +34,12 @@ test_cases:
     010D
     00003410D00
     7E903410D00
+- expected_values:
+    VSS: 73
+  response: |-
+    010D
+    00003410D49
+    7E903410D49
 - expected_values:
     VSS: 81
   response: |-
@@ -53,8 +64,8 @@ test_cases:
     VSS: 0
   response: "010D\n7E8 03 41 0D 00 \n7E9 03 41 0D 00 "
 - expected_values:
-    VSS: 31
-  response: "010D\n7E8 03 41 0D 1F \n7E9 03 41 0D 1F "
+    VSS: 15
+  response: "010D\n7E8 03 41 0D 10 \n7E9 03 41 0D 0F "
 - expected_values:
     VSS: 129
   response: "010D\n7E8 03 41 0D 81 "
@@ -90,11 +101,6 @@ test_cases:
   response: |-
     7E803410D00
     7E903410D00
-- expected_values:
-    VSS: 79
-  response: |-
-    7E803410D4F
-    7E903410D4F
 - expected_values:
     VSS: 177
   response: |-
