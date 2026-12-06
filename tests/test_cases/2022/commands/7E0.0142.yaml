@@ -7,9 +7,6 @@ test_cases:
     VPWR: 13.634
   response: "000 04 41 42 37 40 \n7E9 04 41 42 35 42 "
 - expected_values:
-    VPWR: 13.744
-  response: "000 04 41 42 38 18 \n7E9 04 41 42 35 B0 "
-- expected_values:
     VPWR: 13.824
   response: "000 04 41 42 38 18 \n7E9 04 41 42 36 00 "
 - expected_values:
@@ -109,6 +106,9 @@ test_cases:
 - expected_values:
     VPWR: 14.159
   response: '7E8 04 41 42 37 4F '
+- expected_values:
+    VPWR: 14.158
+  response: "7E8 04 41 42 39 00 \n7E9 04 41 42 37 4E "
 - expected_values:
     VPWR: 13.48
   response: 7E804414234A8
