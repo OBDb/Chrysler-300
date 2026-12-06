@@ -21,14 +21,23 @@ test_cases:
     ECT: 97
   response: 0000A410589
 - expected_values:
+    ECT: 70
+  response: "0105\n000 03 41 05 6E \n7E9 03 41 05 6E "
+- expected_values:
+    ECT: 92
+  response: "0105\n000 03 41 05 84 \n7E9 03 41 05 84 "
+- expected_values:
     ECT: 98
   response: |-
     0105
     0000341058A
     7E90341058A
 - expected_values:
-    ECT: 92
-  response: "0105\n7E8 03 41 05 84 \n7E9 03 41 05 84 "
+    ECT: 61
+  response: "0105\n7E8 03 41 05 65 \n7E9 03 41 05 65 "
+- expected_values:
+    ECT: 89
+  response: "0105\n7E8 03 41 05 81 \n7E9 03 41 05 81 "
 - expected_values:
     ECT: 96
   response: "0105\n7E8 03 41 05 88 "
@@ -44,6 +53,11 @@ test_cases:
 - expected_values:
     ECT: 92
   response: "12F 03 41 05 84 \n7E9 03 41 05 84 "
+- expected_values:
+    ECT: 48
+  response: |-
+    17F03410558
+    7E903410558
 - expected_values:
     ECT: 65
   response: '7E8 03 41 05 69 '
