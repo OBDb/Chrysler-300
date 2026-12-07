@@ -26,20 +26,20 @@ test_cases:
     NO DATA
     7E90462504349
 - expected_values:
-    300_ATF_T_7E1: 20
-  response: '7E9 04 62 50 43 3C '
+    300_ATF_T_7E1: 9
+  response: '7E9 04 62 50 43 31 '
 - expected_values:
     300_ATF_T_7E1: 23
   response: '7E9 04 62 50 43 3F '
 - expected_values:
-    300_ATF_T_7E1: 56
-  response: '7E9 04 62 50 43 60 '
+    300_ATF_T_7E1: 40
+  response: '7E9 04 62 50 43 50 '
 - expected_values:
     300_ATF_T_7E1: 88
   response: '7E9 04 62 50 43 80 '
 - expected_values:
-    300_ATF_T_7E1: 21
-  response: 7E9046250433D
+    300_ATF_T_7E1: 5
+  response: 7E9046250432D
 - expected_values:
     300_ATF_T_7E1: 97
   response: '7E90462504389'
