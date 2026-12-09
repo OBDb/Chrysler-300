@@ -58,6 +58,11 @@ test_cases:
     00004410C2A28
     7E904410C2A34
 - expected_values:
+    RPM: 76
+  response: |-
+    010C
+    11104410C0130
+- expected_values:
     RPM: 81
   response: "010C\n7E8 04 41 0C 01 44 "
 - expected_values:
@@ -97,8 +102,8 @@ test_cases:
     RPM: 224
   response: '7E8 04 41 0C 03 80 '
 - expected_values:
-    RPM: 701
-  response: "7E8 04 41 0C 0A F8 \n7E9 04 41 0C 0A F4 "
+    RPM: 698
+  response: "7E8 04 41 0C 0A F0 \n7E9 04 41 0C 0A E8 "
 - expected_values:
     RPM: 707
   response: "7E8 04 41 0C 0B 0C \n7E9 04 41 0C 0B 0C "
@@ -106,8 +111,8 @@ test_cases:
     RPM: 959
   response: "7E8 04 41 0C 0E FC \n7E9 04 41 0C 0E FC "
 - expected_values:
-    RPM: 981
-  response: "7E8 04 41 0C 0F 2C \n7E9 04 41 0C 0F 54 "
+    RPM: 974
+  response: "7E8 04 41 0C 0F 1C \n7E9 04 41 0C 0F 38 "
 - expected_values:
     RPM: 1042
   response: "7E8 04 41 0C 10 54 \n7E9 04 41 0C 10 48 "
@@ -124,8 +129,8 @@ test_cases:
     RPM: 4385
   response: '7E8 04 41 0C 44 84 '
 - expected_values:
-    RPM: 4761
-  response: "7E8 04 41 0C 4A 50 \n7E9 04 41 0C 4A 64 "
+    RPM: 6305
+  response: "7E8 04 41 0C 62 84 \n7E9 04 41 0C 62 84 "
 - expected_values:
     RPM: 243
   response: 7E804410C03CC
