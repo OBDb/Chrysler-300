@@ -102,6 +102,9 @@ test_cases:
     RPM: 224
   response: '7E8 04 41 0C 03 80 '
 - expected_values:
+    RPM: 550
+  response: "7E8 04 41 0C 08 98 \n7E9 04 41 0C 08 98 "
+- expected_values:
     RPM: 698
   response: "7E8 04 41 0C 0A F0 \n7E9 04 41 0C 0A E8 "
 - expected_values:
