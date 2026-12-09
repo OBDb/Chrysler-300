@@ -86,11 +86,11 @@ test_cases:
     LOAD_PCT: 10.98039
   response: "7E8 03 41 04 1C \n7E9 03 41 04 1C "
 - expected_values:
+    LOAD_PCT: 12.15686
+  response: '7E8 03 41 04 1F '
+- expected_values:
     LOAD_PCT: 11.76471
   response: "7E8 03 41 04 1F \n7E9 03 41 04 1E "
-- expected_values:
-    LOAD_PCT: 18.43137
-  response: '7E8 03 41 04 2F '
 - expected_values:
     LOAD_PCT: 95.29412
   response: "7E8 03 41 04 F7 \n7E9 03 41 04 F3 "
