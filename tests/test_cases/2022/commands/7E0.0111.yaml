@@ -49,6 +49,9 @@ test_cases:
     TP: 86.66667
   response: "01111\n7E8 03 41 11 DD "
 - expected_values:
+    TP: 22.35294
+  response: "01111\nA\x11903411139"
+- expected_values:
     TP: 10.58824
   response: '7E8 03 41 11 1B '
 - expected_values:

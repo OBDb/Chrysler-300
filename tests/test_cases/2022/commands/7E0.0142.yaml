@@ -7,6 +7,9 @@ test_cases:
     VPWR: 13.634
   response: "000 04 41 42 37 40 \n7E9 04 41 42 35 42 "
 - expected_values:
+    VPWR: 14.175
+  response: '000 04 41 42 37 5F '
+- expected_values:
     VPWR: 13.824
   response: "000 04 41 42 38 18 \n7E9 04 41 42 36 00 "
 - expected_values:
@@ -27,6 +30,9 @@ test_cases:
   response: |-
     0000441423809
     7E904414236F3
+- expected_values:
+    VPWR: 14.391
+  response: '0000441423837'
 - expected_values:
     VPWR: 14.245
   response: |-
@@ -104,14 +110,14 @@ test_cases:
     VPWR: 13.311
   response: "7E8 04 41 42 35 80 \n7E9 04 41 42 33 FF "
 - expected_values:
-    VPWR: 14.159
-  response: '7E8 04 41 42 37 4F '
+    VPWR: 14.082
+  response: '7E8 04 41 42 37 02 '
+- expected_values:
+    VPWR: 14.345
+  response: '7E8 04 41 42 38 09 '
 - expected_values:
     VPWR: 14.158
   response: "7E8 04 41 42 39 00 \n7E9 04 41 42 37 4E "
-- expected_values:
-    VPWR: 13.48
-  response: 7E804414234A8
 - expected_values:
     VPWR: 13.279
   response: |-
@@ -126,20 +132,14 @@ test_cases:
     7E80441423702
     7E904414234E1
 - expected_values:
-    VPWR: 14.113
-  response: '7E80441423721'
+    VPWR: 13.66
+  response: '7E9 04 41 42 35 5C '
 - expected_values:
     VPWR: 13.68
   response: '7E9 04 41 42 35 70 '
-- expected_values:
-    VPWR: 13.867
-  response: '7E9 04 41 42 36 2B '
 - expected_values:
     VPWR: 13.132
   response: 7E9044142334C
 - expected_values:
     VPWR: 13.311
   response: 7E904414233FF
-- expected_values:
-    VPWR: 14.19
-  response: n00044142376E
