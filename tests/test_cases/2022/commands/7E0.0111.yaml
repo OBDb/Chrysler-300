@@ -19,6 +19,11 @@ test_cases:
     TP: 12.54902
   response: "0111\n000 03 41 11 20 "
 - expected_values:
+    TP: 11.76471
+  response: |-
+    0111
+    0000341111E
+- expected_values:
     TP: 14.11765
   response: |-
     0111
