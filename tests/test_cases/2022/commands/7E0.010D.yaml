@@ -35,6 +35,11 @@ test_cases:
     00003410D00
     7E903410D00
 - expected_values:
+    VSS: 54
+  response: |-
+    010D
+    00003410D36
+- expected_values:
     VSS: 73
   response: |-
     010D
