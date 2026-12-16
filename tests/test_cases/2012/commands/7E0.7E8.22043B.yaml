@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     300_ODO: 125820.928
   response: 7E80562043B3BFF
+- expected_values:
+    300_ODO: 125829.12
+  response: 7E80562043B3C00
