@@ -22,6 +22,12 @@ test_cases:
   response: "0144\n7E8 04 41 44 80 00 "
 - expected_values:
     EQ_RAT: 1
+  response: |-
+    0144
+    NO DATA
+    7E80441448000
+- expected_values:
+    EQ_RAT: 1
   response: "01441\n000 04 41 44 80 00 "
 - expected_values:
     EQ_RAT: 1
