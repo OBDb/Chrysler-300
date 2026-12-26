@@ -88,6 +88,12 @@ test_cases:
     7E903410D00
 - expected_values:
     VSS: 0
+  response: |-
+    010D
+    NO DATA
+    7E803410D00
+- expected_values:
+    VSS: 0
   response: '7E8 03 41 0D 00 '
 - expected_values:
     VSS: 0
