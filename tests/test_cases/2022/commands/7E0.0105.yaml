@@ -77,9 +77,6 @@ test_cases:
     ECT: 100
   response: "7E8 03 41 05 8C \n7E9 03 41 05 8C "
 - expected_values:
-    ECT: 43
-  response: '7E803410553'
-- expected_values:
     ECT: 47
   response: |-
     7E803410557
@@ -106,5 +103,5 @@ test_cases:
     ECT: 65
   response: '7E9 03 41 05 69 '
 - expected_values:
-    ECT: 43
-  response: '7E903410553'
+    ECT: 29
+  response: '7E903410545'
