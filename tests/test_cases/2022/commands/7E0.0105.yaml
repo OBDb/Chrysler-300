@@ -51,6 +51,12 @@ test_cases:
     7E803410589
     7E903410589
 - expected_values:
+    ECT: 94
+  response: |-
+    0105
+    NO DATA
+    7E803410586
+- expected_values:
     ECT: 92
   response: "12F 03 41 05 84 \n7E9 03 41 05 84 "
 - expected_values:
